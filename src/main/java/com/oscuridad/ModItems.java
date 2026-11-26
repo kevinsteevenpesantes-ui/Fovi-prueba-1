@@ -1,6 +1,6 @@
 package com.oscuridad;
-
 import net.minecraft.item.Item;
+import net.minecraft.item.SwordItem;
 import net.minecraft.item.ToolMaterial;
 import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
@@ -17,9 +17,8 @@ public class ModItems {
     public static final Item FRAGMENTO_OSCURO = new Item(new Item.Settings()
             .registryKey(FRAGMENTO_OSCURO_KEY));
 
-    public static final Item ESPADA_OSCURA = new Item(new Item.Settings()
+    public static final Item ESPADA_OSCURA = new SwordItem(ToolMaterial.NETHERITE, 4.0F, -2.4F, new Item.Settings()
             .registryKey(ESPADA_OSCURA_KEY)
-            .sword(ToolMaterial.NETHERITE, 4.0F, -2.4F)
             .rarity(Rarity.EPIC));
 
     public static void register() {
