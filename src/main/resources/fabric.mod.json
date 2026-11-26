@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "oscuridad",
+  "version": "${version}",
+  "name": "Oscuridad",
+  "description": "Mineral, fragmento, espada y criaturas de la oscuridad (morado y sombras).",
+  "authors": [
+    "Tu nombre"
+  ],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.oscuridad.OscuridadMod"
+    ],
+    "client": [
+      "com.oscuridad.client.OscuridadClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

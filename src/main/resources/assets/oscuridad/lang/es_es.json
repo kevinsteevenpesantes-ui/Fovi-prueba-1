@@ -1,0 +1,8 @@
+{
+  "block.oscuridad.mineral_oscuro": "Mineral Oscuro",
+  "item.oscuridad.fragmento_oscuro": "Fragmento Oscuro",
+  "item.oscuridad.espada_oscura": "Espada de la Oscuridad",
+  "entity.oscuridad.zombie_cobblestone_oscuro": "Zombi de Roca Oscuro",
+  "entity.oscuridad.zombie_cobblestone_consumido": "Zombi de Roca Consumido",
+  "entity.oscuridad.arana_cobblestone_sombras": "Araña de Roca de las Sombras"
+}

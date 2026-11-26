@@ -1,0 +1,8 @@
+{
+  "block.oscuridad.mineral_oscuro": "Dark Ore",
+  "item.oscuridad.fragmento_oscuro": "Dark Fragment",
+  "item.oscuridad.espada_oscura": "Sword of Darkness",
+  "entity.oscuridad.zombie_cobblestone_oscuro": "Dark Cobblestone Zombie",
+  "entity.oscuridad.zombie_cobblestone_consumido": "Consumed Cobblestone Zombie",
+  "entity.oscuridad.arana_cobblestone_sombras": "Shadow Cobblestone Spider"
+}
